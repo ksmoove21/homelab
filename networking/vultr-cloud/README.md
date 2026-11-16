@@ -4,7 +4,7 @@
 
 # Vultr Cloud
 
-[← Networking](../README.md) | [Home Base](../home-base/README.md) | [Cybertron](../cybertron/README.md)
+[← Networking](../README.md) | [UNSC Sanctum](../home-base/README.md) | [Cybertron](../cybertron/README.md)
 
 **Vultr New Jersey** is UNSC's cloud-based networking and services location. It combines Catalyst SD-WAN connectivity, external BGP and DN42 routing, and operational services that support the wider multi-site environment.
 
@@ -20,7 +20,7 @@
 
 ## Routing & Connectivity
 
-The **Catalyst 8000V** connects the Vultr site to Home Base and Cybertron over the UNSC SD-WAN fabric. Its service routing separates the normal private site connection from external DN42 transport.
+The **Catalyst 8000V** connects the Vultr site to UNSC Sanctum and Cybertron over the UNSC SD-WAN fabric. Its service routing separates the normal private site connection from external DN42 transport.
 
 The **MikroTik CHR** participates in DN42 as **AS4242421995** and maintains external WireGuard/eBGP peerings. DN42 route exchange is transported toward Maryland for Cerberus policy enforcement.
 

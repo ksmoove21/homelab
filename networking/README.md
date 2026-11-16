@@ -6,14 +6,14 @@
 
 [← UNSC Homelab](../README.md) | [Security Architecture](../security/README.md) | [Homelab Projects](https://github.com/ksmoove21/homelab-projects)
 
-UNSC connects its Maryland home base, a dedicated ESXi host at Cybertron, and cloud infrastructure at Vultr New Jersey. Each environment serves a different purpose, with shared routing and SD-WAN connectivity bringing the network together.
+UNSC connects UNSC Sanctum in Maryland, a dedicated ESXi host at Cybertron, and cloud infrastructure at Vultr New Jersey. Each environment serves a different purpose, with shared routing and SD-WAN connectivity bringing the network together.
 
 ## Explore the Sites
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<h3><a href="home-base/README.md">Maryland | Home Base</a></h3>
+<h3><a href="home-base/README.md">UNSC Sanctum</a></h3>
 <p>UDM-SE, MikroTik core, Cerberus, Nexus border, and the physical lab.</p>
 </td>
 <td width="33%" valign="top">

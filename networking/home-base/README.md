@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="../../assets/banners/architecture.webp" alt="UNSC Networking, Maryland Home Base" width="100%" />
+  <img src="../../assets/banners/architecture.webp" alt="UNSC Networking, UNSC Sanctum" width="100%" />
 </p>
 
-# Maryland | Home Base
+# UNSC Sanctum
 
 [← Networking](../README.md) | [Architecture](../architecture/README.md) | [WAN](../wan/README.md)
 
-Maryland is the physical foundation of UNSC: the shared Internet edge, protected lab, high-speed data plane, and home-hosted services all meet here. Its design separates **shared connectivity** from the **lab's routed security boundary**.
+UNSC Sanctum, in Maryland, is the physical foundation of UNSC: the shared Internet edge, protected lab, high-speed data plane, and home-hosted services all meet here. Its design separates **shared connectivity** from the **lab's routed security boundary**.
 
-## Explore Home Base
+## Explore UNSC Sanctum
 
 <table>
 <tr>
@@ -43,6 +43,6 @@ The Nexus provides the server/storage data plane. ESXi hosts connect at dual 10 
 
 ## Connected Infrastructure
 
-Home Base hosts the vSphere compute and EVE-NG clusters, Alpha/TrueNAS storage, Janus/Hyper-V, Hornet backup and file services, and supporting identity, monitoring, and administration services.
+UNSC Sanctum hosts the vSphere compute and EVE-NG clusters, Alpha/TrueNAS storage, Janus/Hyper-V, Hornet backup and file services, and supporting identity, monitoring, and administration services.
 
 [Explore Cerberus](cerberus/README.md) · [Security Architecture](../../security/README.md) · [Explore Nexus VRFs](nexus/README.md) · [View the overall topology](../../README.md#architecture) · [Homelab Projects](https://github.com/ksmoove21/homelab-projects)

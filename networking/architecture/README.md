@@ -49,7 +49,7 @@ This separation lets shared household services and dedicated lab routing coexist
 
 ## Explore Site Architecture
 
-- [Maryland | Home Base](../home-base/README.md)
+- [UNSC Sanctum](../home-base/README.md)
 - [Cybertron](../cybertron/README.md)
 - [Vultr Cloud](../vultr-cloud/README.md)
 
