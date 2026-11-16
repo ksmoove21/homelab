@@ -40,4 +40,4 @@ UniFi IPS produces security detections that are also collected by CrowdSec, allo
 
 Cerberus is optimized around **granular lab segmentation**, while the UDM-SE handles **shared edge zones, Internet admission, and IPS inspection**. Their responsibilities complement one another without repeating the entire service-policy matrix.
 
-[Explore CrowdSec](../threat-intelligence/README.md) · [UNSC Sanctum](../../networking/home-base/README.md)
+[Explore CrowdSec](../threat-intelligence/README.md) · [UNSC Sanctum](../../networking/sanctum/README.md)

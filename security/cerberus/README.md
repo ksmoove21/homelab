@@ -4,7 +4,7 @@
 
 # Cerberus | Service-Level Segmentation
 
-[← Security](../README.md) | [Nexus Routing](../../networking/home-base/nexus/README.md) | [UNSC Sanctum](../../networking/home-base/README.md)
+[← Security](../README.md) | [Nexus Routing](../../networking/home-base/nexus/README.md) | [UNSC Citadel](../../networking/home-base/README.md)
 
 **Cerberus**, the Palo Alto PA-5220, enforces security policy for the protected lab. The network is deliberately segmented into service-specific Nexus VRFs, each associated with a corresponding **Palo Alto security zone**.
 

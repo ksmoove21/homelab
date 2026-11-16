@@ -4,7 +4,7 @@
 
 # Cybertron
 
-[← Networking](../README.md) | [UNSC Sanctum](../home-base/README.md) | [Vultr Cloud](../vultr-cloud/README.md)
+[← Networking](../README.md) | [UNSC Citadel](../home-base/README.md) | [Vultr Cloud](../vultr-cloud/README.md)
 
 **Cybertron** is UNSC's dedicated remote infrastructure host at **MyInterServer**. One physical ESXi server runs the site's virtualization, network security, SD-WAN, identity, backup, and hosted application workloads.
 

@@ -4,7 +4,7 @@
 
 # UNSC-BORDER-01 | Nexus VRF Fabric & BGP
 
-[← UNSC Sanctum](../README.md) | [Cerberus](../cerberus/README.md) | [Networking](../../README.md)
+[← UNSC Citadel](../README.md) | [Cerberus](../cerberus/README.md) | [Networking](../../README.md)
 
 The **Cisco Nexus 92160YC-X** is the high-speed switching and segmented routing fabric for UNSC's home lab. It connects the physical compute hosts, TrueNAS storage, and Cerberus while maintaining separate routing instances for individual infrastructure services.
 
@@ -88,4 +88,4 @@ The `greenline_pc` VRF also contains an additional peer in **AS66542**, while `t
 
 [Explore service-level security policy](../../../security/cerberus/README.md).
 
-[Explore Cerberus](../cerberus/README.md) · [← UNSC Sanctum](../README.md) · [UNSC Topology](../../../README.md#architecture)
+[Explore Cerberus](../cerberus/README.md) · [← UNSC Citadel](../README.md) · [UNSC Topology](../../../README.md#architecture)

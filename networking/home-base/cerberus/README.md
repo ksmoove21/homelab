@@ -4,7 +4,7 @@
 
 # Cerberus | Routing & BGP
 
-[← UNSC Sanctum](../README.md) | [Nexus VRFs & BGP](../nexus/README.md) | [Networking](../../README.md) | [WAN](../../wan/README.md)
+[← UNSC Citadel](../README.md) | [Nexus VRFs & BGP](../nexus/README.md) | [Networking](../../README.md) | [WAN](../../wan/README.md)
 
 **Cerberus**, a Palo Alto PA-5220, provides the routed-domain handoffs for the Maryland lab. The 40 GbE connection to the Nexus carries its segmented lab handoffs, while additional interfaces connect WAN, SD-WAN, management, and externally routed services.
 
@@ -48,4 +48,4 @@ Nexus service VRFs establish their BGP peerings with the matching Cerberus virtu
 
 For service-zone mappings, firewall rules, and east-west access enforcement, see [Cerberus Security](../../../security/cerberus/README.md).
 
-[← UNSC Sanctum](../README.md) · [Explore the WAN](../../wan/README.md)
+[← UNSC Citadel](../README.md) · [Explore the WAN](../../wan/README.md)

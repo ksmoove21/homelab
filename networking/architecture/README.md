@@ -49,7 +49,8 @@ This separation lets shared household services and dedicated lab routing coexist
 
 ## Explore Site Architecture
 
-- [UNSC Sanctum](../home-base/README.md)
+- [UNSC Citadel](../home-base/README.md)
+- [UNSC Sanctum](../sanctum/README.md)
 - [Cybertron](../cybertron/README.md)
 - [Vultr Cloud](../vultr-cloud/README.md)
 

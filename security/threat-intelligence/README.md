@@ -13,7 +13,7 @@ UNSC centralizes threat detection and distribution through **CrowdSec** hosted a
 | Source | Contribution |
 | --- | --- |
 | **UNSC-EDGE-01 / UniFi IPS** | Blocked high-severity intrusion events and edge telemetry |
-| **Cerberus / PAN-OS** | UNSC Sanctum traffic and ingress-security events |
+| **Cerberus / PAN-OS** | UNSC Citadel traffic and ingress-security events |
 | **Chimera / PAN-OS** | Cybertron traffic and ingress-security events |
 | **UniFi Network Optimizer** | Historical traffic analysis and correlated threat patterns |
 | **CrowdSec** | Detection scenarios, local decisions, community intelligence, and distribution |

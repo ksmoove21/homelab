@@ -6,21 +6,25 @@
 
 [← UNSC Homelab](../README.md) | [Security Architecture](../security/README.md) | [Homelab Projects](https://github.com/ksmoove21/homelab-projects)
 
-UNSC connects UNSC Sanctum in Maryland, a dedicated ESXi host at Cybertron, and cloud infrastructure at Vultr New Jersey. Each environment serves a different purpose, with shared routing and SD-WAN connectivity bringing the network together.
+UNSC connects two distinct Maryland domains, the Sanctum household network and the Citadel lab, with dedicated infrastructure at Cybertron and cloud services at Vultr New Jersey. Each environment serves a different purpose, with shared routing and SD-WAN connectivity bringing the network together.
 
 ## Explore the Sites
 
 <table>
 <tr>
-<td width="33%" valign="top">
-<h3><a href="home-base/README.md">UNSC Sanctum</a></h3>
-<p>UDM-SE, MikroTik core, Cerberus, Nexus border, and the physical lab.</p>
+<td width="25%" valign="top">
+<h3><a href="home-base/README.md">UNSC Citadel</a></h3>
+<p>Cerberus, Nexus, Catalyst SD-WAN, and the physical lab.</p>
 </td>
-<td width="33%" valign="top">
+<td width="25%" valign="top">
+<h3><a href="sanctum/README.md">UNSC Sanctum</a></h3>
+<p>UniFi gateway, household switching and Wi-Fi, and edge firewall zones.</p>
+</td>
+<td width="25%" valign="top">
 <h3><a href="cybertron/README.md">Cybertron</a></h3>
 <p>MyInterServer, dedicated ESXi, Chimera, identity services, and hosted applications.</p>
 </td>
-<td width="33%" valign="top">
+<td width="25%" valign="top">
 <h3><a href="vultr-cloud/README.md">Vultr Cloud</a></h3>
 <p>Cloud routing, DN42, CrowdSec, Dashy, and remote access.</p>
 </td>

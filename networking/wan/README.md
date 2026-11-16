@@ -56,7 +56,8 @@ At home, the HE 6in4 path terminates on **c4331-md01** and exchanges IPv6 reacha
 
 | Location | Connectivity & Infrastructure |
 | --- | --- |
-| **[UNSC Sanctum](../home-base/README.md)** | Shared residential edge, Cerberus security boundary, on-premises compute, and ISR4331 SD-WAN edge |
+| **[UNSC Citadel](../home-base/README.md)** | Cerberus security boundary, on-premises compute, and ISR4331 SD-WAN edge |
+| **[UNSC Sanctum](../sanctum/README.md)** | UniFi residential distribution and shared Internet edge |
 | **[Cybertron](../cybertron/README.md)** | MyInterServer dedicated ESXi host, Chimera, and a Catalyst 8000V SD-WAN edge |
 | **[Vultr Cloud](../vultr-cloud/README.md)** | New Jersey cloud routing, DN42 edge, CrowdSec, Dashy, and remote-access services |
 

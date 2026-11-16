@@ -16,15 +16,18 @@ flowchart TB
     X(["Xfinity"])
     T(["T-Mobile"])
 
-    subgraph HOME["UNSC HOME"]
+    subgraph HOME["MARYLAND"]
+        subgraph SANCTUM["UNSC SANCTUM"]
+            EDGE["UNSC-EDGE-01"]
+        end
         direction TB
-        EDGE["UNSC-EDGE-01"]
+        subgraph CITADEL["UNSC CITADEL"]
         CORE["UNSC-CORE-01"]
         CER["Cerberus"]
         BORDER["UNSC-BORDER-01"]
         MD["c4331-md01"]
 
-        subgraph LAB["LAB"]
+        subgraph LAB["COMPUTE & SERVICES"]
             direction LR
             COMPUTE["Mercury · Neptune · Uranus"]
             EVE["Earth · Jupiter · Mars<br/>Reach · Titan · Venus"]
@@ -32,7 +35,6 @@ flowchart TB
             JANUS["Janus · Hornet"]
         end
 
-        EDGE --> CORE
         CORE --> CER
         CORE <-. "40 GbE" .-> BORDER
         CER <-->|"40 GbE"| BORDER
@@ -41,6 +43,8 @@ flowchart TB
         BORDER --- ALPHA
         BORDER --- JANUS
         CER --- MD
+        end
+        EDGE --> CORE
     end
 
     subgraph CYBER["CYBERTRON"]
@@ -84,6 +88,8 @@ flowchart TB
 *Core to Border and Border to Cerberus are 40 GbE physical links. Cerberus is the routed security boundary for protected lab networks.*
 
 ## Explore the Infrastructure
+
+[UNSC Sanctum](networking/sanctum/README.md) · [UNSC Citadel](networking/home-base/README.md)
 
 <table>
   <tr>
