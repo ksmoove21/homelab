@@ -2,6 +2,13 @@
 
 UNSC is my multi-site infrastructure homelab, built around systems, storage, networking, and virtualization. It brings together enterprise hardware, virtualized platforms, and cloud services for hands-on engineering and experimentation.
 
+## Recent Engineering Highlights · October–December 2026
+
+- **[UNSC FleetNET](https://github.com/ksmoove21/unsc-fleetnet):** Built out an independently routed, multi-site network with two Internet borders and dual-homed branches. Moved internal BGP sessions to loopbacks and verified that branch traffic could detour through the other border during a tunnel failure.
+- **[CrowdSec on FleetNET](security/threat-intelligence/README.md):** Extended centralized threat decisions to selected MikroTik border routers so matching Internet traffic can be blocked before it enters branch tunnels. Site firewalls still control which services are published.
+- **Technotron public DNS:** Brought up an Internet-facing DNS service as part of the homelab’s public-service infrastructure.
+- **Graylog network visibility:** Integrated NetFlow from four FleetNET routers and built a traffic dashboard to investigate flows across the borders and branches.
+
 ## The Lab
 
 <p align="center">
