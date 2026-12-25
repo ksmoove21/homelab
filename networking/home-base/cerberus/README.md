@@ -26,13 +26,13 @@ These seven virtual routers maintain the site's separate route tables and inter-
 
 ### Shared Internet Edge
 
-`UNSC-EDGE-01` participates in eBGP as **AS65000**. It exchanges routes with three Cerberus routing domains:
+`UNSC-SANCTUM-EDGE` participates in eBGP as **AS65000**. It exchanges routes with three Cerberus routing domains:
 
 | Cerberus Virtual Router | ASN | BGP Peer |
 | --- | --- | --- |
-| **Greenline** | **AS65100** | UNSC-EDGE-01, AS65000 |
-| **Redline** | **AS65200** | UNSC-EDGE-01, AS65000 |
-| **Blueline** | **AS65300** | UNSC-EDGE-01, AS65000 |
+| **Greenline** | **AS65100** | UNSC-SANCTUM-EDGE, AS65000 |
+| **Redline** | **AS65200** | UNSC-SANCTUM-EDGE, AS65000 |
+| **Blueline** | **AS65300** | UNSC-SANCTUM-EDGE, AS65000 |
 
 This provides separate routing relationships for production, personal, and experimental networks while retaining a shared upstream Internet edge.
 

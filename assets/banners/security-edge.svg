@@ -16,7 +16,7 @@
 <text x="125" y="194" font-family="Arial,sans-serif" font-size="88" font-weight="900" letter-spacing="3" fill="#f1f2ee">UNIFI EDGE</text>
 <rect x="126" y="218" width="468" height="4" fill="url(#accent)"/>
 <text x="127" y="266" font-family="Arial,sans-serif" font-size="24" letter-spacing="4" fill="#8ac6d5">DOMAIN ZONES  |  IPS  |  WAN PROTECTION</text>
-<text x="127" y="378" font-family="Arial,sans-serif" font-size="22" letter-spacing="4" fill="#dcb782">UNSC-EDGE-01 / PERIMETER</text>
+<text x="127" y="378" font-family="Arial,sans-serif" font-size="22" letter-spacing="4" fill="#dcb782">UNSC-SANCTUM-EDGE / PERIMETER</text>
 <circle cx="1305" cy="180" r="165" fill="#3bc5ea" opacity=".055" filter="url(#glow)"/>
 <circle cx="1305" cy="180" r="150" fill="none" stroke="#398eac" stroke-opacity=".24" stroke-width="2"/>
 <circle cx="1305" cy="180" r="112" fill="none" stroke="#4daac8" stroke-opacity=".25" stroke-dasharray="10 10"/>

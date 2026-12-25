@@ -2,15 +2,15 @@
   <img src="../../assets/banners/security-edge.svg" alt="UNSC UniFi Edge Security" width="100%" />
 </p>
 
-# UNSC-EDGE-01 | Domain & Edge Security
+# UNSC-SANCTUM-EDGE | Domain & Edge Security
 
 [← Security](../README.md) | [Cerberus](../cerberus/README.md) | [Networking](../../networking/README.md)
 
-The UniFi Dream Machine Special Edition is the shared edge for household and lab connectivity. In addition to its WAN and routing functions, **UNSC-EDGE-01** provides zone-based policy enforcement, intrusion prevention, filtering, and integration with centralized threat intelligence.
+The production UniFi gateway is the shared edge for household and lab connectivity. In addition to its WAN and routing functions, **UNSC-SANCTUM-EDGE** provides zone-based policy enforcement, intrusion prevention, filtering, and integration with centralized threat intelligence.
 
 ## Domain-Level Zones
 
-The UDM-SE recognizes the major protected-lab domains through corresponding UniFi firewall zones:
+The UniFi gateway recognizes the major protected-lab domains through corresponding UniFi firewall zones:
 
 | UNSC domain | UniFi zone |
 | --- | --- |

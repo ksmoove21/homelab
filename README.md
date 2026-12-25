@@ -25,7 +25,7 @@ flowchart TB
 
     subgraph HOME["MARYLAND"]
         subgraph SANCTUM["UNSC SANCTUM"]
-            EDGE["UNSC-EDGE-01"]
+            EDGE["UNSC-SANCTUM-EDGE"]
         end
         direction TB
         subgraph CITADEL["UNSC CITADEL"]

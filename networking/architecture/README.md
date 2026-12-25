@@ -39,7 +39,7 @@ Those are the **physical** links. Logically, Cerberus remains the routed securit
 
 | Component | Architectural reason |
 | --- | --- |
-| **UNSC-EDGE-01** | Shared Internet entry and WAN failover |
+| **UNSC-SANCTUM-EDGE** | Shared Internet entry and WAN failover |
 | **UNSC-CORE-01** | Common aggregation for household and lab connectivity |
 | **Cerberus** | Virtual-router aggregation, external routing exchange, and routed lab handoffs |
 | **UNSC-BORDER-01** | High-speed server, storage, and firewall data plane |

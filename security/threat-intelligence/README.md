@@ -12,7 +12,7 @@ UNSC centralizes threat detection and distribution through **CrowdSec** hosted a
 
 | Source | Contribution |
 | --- | --- |
-| **UNSC-EDGE-01 / UniFi IPS** | Blocked high-severity intrusion events and edge telemetry |
+| **UNSC-SANCTUM-EDGE / UniFi IPS** | Blocked high-severity intrusion events and edge telemetry |
 | **Cerberus / PAN-OS** | UNSC Citadel traffic and ingress-security events |
 | **Chimera / PAN-OS** | Cybertron traffic and ingress-security events |
 | **UniFi Network Optimizer** | Historical traffic analysis and correlated threat patterns |
@@ -26,7 +26,7 @@ CrowdSec publishes a shared threat feed consumed by:
 
 - **Cerberus**, through Palo Alto external dynamic lists and security policy.
 - **Chimera**, using the corresponding PAN-OS threat-list enforcement.
-- **UNSC-EDGE-01**, through UniFi dynamic IPv4 lists and firewall rules.
+- **UNSC-SANCTUM-EDGE**, through UniFi dynamic IPv4 lists and firewall rules.
 
 The UDM-SE uses a combined list alongside a dedicated local-decision list. Graylog receives centralized UniFi telemetry through the logging relay, supporting search and investigation alongside detection.
 

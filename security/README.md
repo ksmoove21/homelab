@@ -19,7 +19,7 @@ The architecture brings together **Palo Alto firewalls, UniFi zone-based policy 
 <p>How Nexus VRFs map to Palo Alto zones and why traffic between services passes through firewall policy.</p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="udm-se/README.md">UNSC-EDGE-01 | Domain & Edge Security</a></h3>
+<h3><a href="udm-se/README.md">UNSC-SANCTUM-EDGE | Domain & Edge Security</a></h3>
 <p>How the Dream Machine maps BlueLine, RedLine, and GreenLine to zones while providing IPS and perimeter controls.</p>
 </td>
 </tr>
